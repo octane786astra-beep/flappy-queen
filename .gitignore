@@ -1,0 +1,9 @@
+node_modules
+dist
+.vercel
+# Originals can carry location data, so they stay on your computer.
+photos/face/*
+photos/buildings/*
+!photos/**/.gitkeep
+!photos/face/faces.json
+.env*

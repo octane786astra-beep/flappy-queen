@@ -1,0 +1,93 @@
+{
+ "grin": {
+  "centre": [
+   310,
+   361
+  ],
+  "headHeight": 725,
+  "size": 98,
+  "hat": [
+   325,
+   21,
+   15
+  ]
+ },
+ "homework": {
+  "centre": [
+   287,
+   312
+  ],
+  "headHeight": 592,
+  "size": 96,
+  "hat": [
+   287,
+   30,
+   8
+  ]
+ },
+ "gasp": {
+  "centre": [
+   316,
+   404
+  ],
+  "headHeight": 785,
+  "size": 101,
+  "hat": [
+   296,
+   24,
+   0
+  ]
+ },
+ "cola": {
+  "centre": [
+   395,
+   383
+  ],
+  "headHeight": 520,
+  "size": 74,
+  "hat": [
+   340,
+   33,
+   0
+  ]
+ },
+ "pout": {
+  "centre": [
+   300,
+   340
+  ],
+  "headHeight": 675,
+  "size": 98,
+  "hat": [
+   255,
+   12,
+   -16
+  ]
+ },
+ "glam": {
+  "centre": [
+   306,
+   286
+  ],
+  "headHeight": 455,
+  "size": 80,
+  "hat": [
+   321,
+   18,
+   4
+  ]
+ },
+ "stare": {
+  "centre": [
+   291,
+   364
+  ],
+  "headHeight": 727,
+  "size": 98,
+  "hat": [
+   276,
+   14,
+   0
+  ]
+ }
+}

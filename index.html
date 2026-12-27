@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Flappy Queen</title>
+  <meta name="description" content="A very small game for a very big day." />
+  <meta name="robots" content="noindex, nofollow, noimageindex" />
+  <meta name="theme-color" content="#8fd3e8" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Flappy Queen" />
+  <meta property="og:description" content="A very small game for a very big day." />
+  <meta property="og:image" content="%SITE%/share.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="/icon.png" />
+  <link rel="apple-touch-icon" href="/icon.png" />
+  <link rel="manifest" href="/app.webmanifest" />
+</head>
+<body>
+  <canvas id="game" hidden aria-label="Flappy Queen game. Press space or tap to flap."></canvas>
+  <div id="ui">
+    <p id="score" hidden></p>
+    <p id="toast" role="status"></p>
+    <div id="tools">
+      <button id="mute" type="button" aria-pressed="false" aria-label="Mute sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4.5v-15L8 9z" fill="currentColor"/><path class="on" d="M16 8.5q3 3.5 0 7M18.5 6q5 6 0 12"/><path class="off" d="M16.5 9.5l5 5m0-5l-5 5"/></svg></button>
+    </div>
+    <section id="start" hidden>
+      <h1 id="title" aria-label="Flappy Queen"></h1>
+      <p class="tag">starring <strong id="friend"></strong></p>
+      <p id="dare" class="tag dare" hidden></p>
+      <p class="hint"><span class="touch">Tap to flap</span><span class="keys">Click or press space to flap</span></p>
+    </section>
+    <section id="pause" hidden><p class="tag big">Paused</p><p class="hint">Flap to carry on</p></section>
+    <section id="card" hidden aria-labelledby="line">
+      <h2 id="line"></h2>
+      <dl><div><dt>Score</dt><dd id="final"></dd></div><div><dt>Best</dt><dd id="best"></dd></div></dl>
+      <figure><div id="faces"></div><figcaption id="caption"></figcaption></figure>
+      <div class="row"><button id="again" type="button" class="main">Play again</button><button id="share" type="button">Challenge a friend</button></div>
+      <input id="link" readonly hidden aria-label="Challenge link" />
+    </section>
+  </div>
+  <noscript>This game needs JavaScript.</noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

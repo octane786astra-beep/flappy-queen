@@ -1,0 +1,10 @@
+# Only what the build needs is uploaded. Original photos never leave this computer.
+/*
+!src
+!public
+!index.html
+!package.json
+!package-lock.json
+!tsconfig.json
+!vite.config.ts
+!vercel.json
